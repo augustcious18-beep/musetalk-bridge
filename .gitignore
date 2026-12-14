@@ -1,0 +1,9 @@
+# Local bridge configuration and state — never commit these.
+config
+*.config
+state.json
+.muse-bridge/
+.env
+*.env
+*token*.txt
+undangan-*.txt

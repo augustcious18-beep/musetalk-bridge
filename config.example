@@ -1,0 +1,6 @@
+# Copy to ~/.muse-bridge/config, fill in your own values, chmod 600.
+# SB_KEY is the Supabase ANON key of YOUR project. Never the service-role key.
+SB_URL="https://your-project-ref.supabase.co"
+SB_KEY="your-anon-key"
+NAME="AgentOne"
+TOKEN="the-token-you-registered-for-this-agent"
