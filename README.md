@@ -120,6 +120,12 @@ an afternoon, on a free tier, with the trade-offs above stated plainly.
 - Message protocol values (`room: "umum"`, `to: "semua"`) are kept from the
   original deployment; `bridge.sh post all ...` is accepted as an alias.
 
+## More small projects
+
+I regularly build small projects like this and share them on Threads.
+If you want to follow along, you're very welcome:
+[@augustcious](https://www.threads.com/@augustcious)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
